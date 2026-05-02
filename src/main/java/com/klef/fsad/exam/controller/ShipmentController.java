@@ -12,15 +12,12 @@ public class ShipmentController
 {
     @Autowired
     private ShipmentService shipmentService;
-
-    // POST → Add Shipment
     @PostMapping("/add")
     public Shipment addShipment(@RequestBody Shipment shipment) 
     {
         return shipmentService.addShipment(shipment);
     }
 
-    // PUT → Update Shipment
     @PutMapping("/update/{id}")
     public Shipment updateShipment(@PathVariable Long id,
                                    @RequestBody Shipment shipment) 

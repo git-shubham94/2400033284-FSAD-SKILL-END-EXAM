@@ -8,7 +8,7 @@ import java.util.Date;
 public class Shipment 
 {
     @Id
-    private Long shipmentId;   // MUST be provided manually
+    private Long shipmentId;  
 
     @Column(nullable = false)
     private String name;
@@ -21,7 +21,6 @@ public class Shipment
     private String origin;
     private String destination;
 
-    // Getters & Setters
 
     public Long getShipmentId() {
         return shipmentId;
